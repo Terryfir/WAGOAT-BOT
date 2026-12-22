@@ -1,6 +1,6 @@
 {
-  "prefix": "/",
-  "botName": "WAGOAT-BOT",
+  "prefix": "!",
+  "botName": "Terry",
   "language": "en",
   "adminBot": [
     "YOUR_WHATSAPP_ID"
@@ -8,7 +8,7 @@
   "DEV": [
     "YOUR_WHATSAPP_ID"
   ],
-  "phoneNumber": "YOUR_PHONE_NUMBER_WITH_COUNTRY_CODE",
+  "phoneNumber": "+27794039844",
   "loginMode": "pair",
   "sessionID": "",
   "authFolder": "./auth",
