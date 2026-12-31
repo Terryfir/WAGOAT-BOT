@@ -10,7 +10,7 @@
   ],
   "phoneNumber": "27794039844",
   "loginMode": "pair",
-  "sessionID": "Wagoat~YRa0qN5p",
+  "sessionID": "",
   "authFolder": "./auth",
   "database": {
     "type": "json",
